@@ -1,26 +1,12 @@
+<a href="https://www.simplifycode.com.br"><img src="./assets/banner.svg" alt="Simplify Code" width="100%"></a>
+
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg">
-  <img src="./assets/logo-light.svg" alt="Simplify Code" width="240">
-</picture>
+📌 [**media//play**](https://github.com/Simplify-Codes/media-play): cursos em outros idiomas com legenda e dublagem em português, feitas por IA no seu PC
+
+<br>
+
+[![Site](https://img.shields.io/badge/simplifycode.com.br-0E2E28?style=for-the-badge&logo=googlechrome&logoColor=58D2B5)](https://www.simplifycode.com.br)
+[![E-mail](https://img.shields.io/badge/contato@simplifycode.com.br-0E2E28?style=for-the-badge&logo=gmail&logoColor=58D2B5)](mailto:contato@simplifycode.com.br)
 
 </div>
-
-## Oi 👋
-
-Somos a **Simplify Code**, uma equipe de desenvolvimento de São Paulo.
-
-Aqui ficam os projetos que a gente deixa abertos.
-
-## Projetos
-
-| Projeto | Descrição |
-|---|---|
-| [media//play](https://github.com/Simplify-Codes/media-play) | Assistir cursos em outros idiomas com legenda e dublagem em português, geradas por IA no próprio PC. |
-
-## Contato
-
-Dúvida ou bug em algum projeto: abre uma issue no repositório dele.
-
-Outros assuntos: [contato@simplifycode.com.br](mailto:contato@simplifycode.com.br) · [simplifycode.com.br](https://www.simplifycode.com.br)
